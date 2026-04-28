@@ -12,4 +12,4 @@ BlindHire is a skill-first hiring platform that removes bias by hiding identity 
 https://blindhire.lovable.app
 
 ## Demo Video
-(Paste your Google Drive link here)
+https://drive.google.com/file/d/18pw0sRQ1OfRNnX9skGdsVWfVwRuHqv3R/view?usp=sharing
